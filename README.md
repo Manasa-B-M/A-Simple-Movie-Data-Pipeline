@@ -64,7 +64,7 @@ While doing this project, I learned how to:
 
 # Author
 *Manasa B M*
-Data Engineering Enthusiast
+[GitHub Profile](https://github.com/Manasa-B-M)
 Bangalore, Karnataka
 
 That’s all about this project.
